@@ -1,0 +1,11 @@
+# macOS system files
+.DS_Store
+
+# Compiled simulation executables
+alu
+alu_sc
+alu_sim
+alu_tv
+
+# Generated waveform files
+*.vcd

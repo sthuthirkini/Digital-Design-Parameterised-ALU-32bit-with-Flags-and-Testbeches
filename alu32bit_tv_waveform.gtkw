@@ -1,0 +1,42 @@
+[*]
+[*] GTKWave Analyzer v3.4.0 (w)1999-2022 BSI
+[*] Sun Dec 20 17:55:52 2026
+[*]
+[dumpfile] "/Users/sthuthirkini/SystemVerilog/ALU/alu32bit_tv_waveform.vcd"
+[dumpfile_mtime] "Sun Dec 20 17:46:58 2026"
+[dumpfile_size] 3642
+[savefile] "/Users/sthuthirkini/SystemVerilog/ALU/alu32bit_tv_waveform.gtkw"
+[timestart] 0
+[size] 1333 600
+[pos] -1 -1
+*-14.763140 82800 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+[treeopen] alu32bit_tv_tb.
+[sst_width] 40
+[signals_width] 202
+[sst_expanded] 0
+[sst_vpaned_height] 159
+@22
+alu32bit_tv_tb.a[31:0]
+alu32bit_tv_tb.b[31:0]
+@28
+alu32bit_tv_tb.ALUControl[1:0]
+@22
+alu32bit_tv_tb.Result[31:0]
+@800029
+alu32bit_tv_tb.ALUFlags[3:0]
+@29
+(0)alu32bit_tv_tb.ALUFlags[3:0]
+(1)alu32bit_tv_tb.ALUFlags[3:0]
+(2)alu32bit_tv_tb.ALUFlags[3:0]
+(3)alu32bit_tv_tb.ALUFlags[3:0]
+@1001201
+-group_end
+@22
+alu32bit_tv_tb.dut.condinvb[31:0]
+alu32bit_tv_tb.dut.sum[32:0]
+@28
+alu32bit_tv_tb.expected_flags[3:0]
+@22
+alu32bit_tv_tb.expected_result[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
